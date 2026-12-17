@@ -1,0 +1,20 @@
+{
+  "name": "pipelex_sdk",
+  "package": "pipelex-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة pipelex_sdk للغة APL",
+  "description": "مكتبة pipelex_sdk للغة APL. كلمات عربية للغة APL تلف حزمة pipelex_sdk.",
+  "entry": "pipelex_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pipelex-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pipelex_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pipelex_sdk"
+}
